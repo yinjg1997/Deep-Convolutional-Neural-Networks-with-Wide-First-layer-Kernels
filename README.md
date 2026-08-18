@@ -1,5 +1,7 @@
+
+
 # Deep-Convolutional-Neural-Networks-with-Wide-First-layer-Kernels
-这是一个首层卷积为宽卷积的深度神经网络Deep Convolutional Neural Networks with Wide First-layer Kernels (WDCNN)的实现，该模型具有优越的抗噪能力，可用于轴承的智能故障诊断。
+这是一个首层卷积为宽卷积（kernel_size=64）的深度神经网络Deep Convolutional Neural Networks with Wide First-layer Kernels (WDCNN)的实现，该模型具有优越的抗噪能力，可用于轴承的智能故障诊断。
 
 通过借鉴该模型，发表科研论文两篇
 > [Intelligent Motor Bearing Fault Diagnosis Using Channel Attention-Based CNN](https://www.mdpi.com/2032-6653/13/11/208)
@@ -18,5 +20,3 @@
 
 # 卷积可视化
 ![Visualization of all convolutional neuron activations in WDCNN](./gitIMGs/vis_feature_map.png)
-
-
